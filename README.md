@@ -2,6 +2,10 @@
 
 # Laravel Rust GDPR Audit Log
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-gdpr-audit-log?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-gdpr-audit-log/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-gdpr-audit-log/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-gdpr-audit-log/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-gdpr-audit-log?style=flat-square)](LICENSE.md)
+
 The GDPR asks controllers to keep records of their processing (Art. 30) and to demonstrate compliance (Art. 5(2), accountability). This crate keeps an audit trail of who viewed, changed, deleted or anonymized personal data for [Laravel for Rust](https://laravel.com/rust), over the fields declared on [laravel-rust-gdpr](https://github.com/jeffersongoncalves/laravel-rust-gdpr).
 
 - **Column names, never values:** the log doesn't copy the data it protects.
