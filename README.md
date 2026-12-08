@@ -22,8 +22,8 @@ Rust port of [jeffersongoncalves/laravel-gdpr-audit-log](https://github.com/jeff
 
 ```toml
 [dependencies]
-laravel-rust-gdpr = { git = "https://github.com/jeffersongoncalves/laravel-rust-gdpr" }
-laravel-rust-gdpr-audit-log = { git = "https://github.com/jeffersongoncalves/laravel-rust-gdpr-audit-log" }
+laravel-rust-gdpr = "0.1"
+laravel-rust-gdpr-audit-log = "0.1"
 ```
 
 ```rust
